@@ -20,10 +20,11 @@
 
 ## Veyon 4.0.x (Q3/2017)
 
+* Relaunch as "Veyon"
 * Rewritten core architecture with support for plugins
-* Completely revised Veyon Master 
+* Completely revised Master application 
 * New CLI (command line interface) tool for automating common operations
 * Full support for LDAP/AD integration
 * Fine-grained computer access control via access control rules
-* Heavily improved demo mode
+* Improved demo mode stability and performance
 * Full support for Windows 7, 8 and 10
