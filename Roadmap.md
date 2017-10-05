@@ -8,7 +8,7 @@
   * Move more platform-specific code from core to platform plugins
 * Master
   * Support for custom sort order of computers (#126)
-  * Use existing connection for remote control for immediate access (#123)
+  * Use existing connection for remote control to gain immediate access (#123)
   * Configurable update interval
 * Local data plugin
   * Add CLI support
