@@ -1,13 +1,13 @@
 # Roadmap
 
-## Veyon 4.1.x
+## Veyon 4.1.x (Q2/2018)
 
 * Core module for encrypting/decrypting internal configurable passwords such as VNC server and LDAP server passwords (#87)
 * Extend plugin API by method for updating settings between versions
 * Move more platform-specific code from core to platform plugins
 * Master
   * Support for custom sort order of computers (#126)
-  * Use existing connection for remote control
+  * Use existing connection for remote control (#123)
 * Local data plugin
   * Add CLI support
   * Add CSV import support
@@ -17,7 +17,7 @@
   * Use standard-conform LDAP filters (do not omit round brackets)
   * Add support for LDAPS/TLS (#77)
 
-## Veyon 4.0.x
+## Veyon 4.0.x (Q3/2017)
 
 * Rewritten core architecture with support for plugins
 * Completely revised Veyon Master 
