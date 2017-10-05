@@ -1,4 +1,4 @@
 Welcome to the Veyon wiki!
 
-[[Roadmap]]
-[[Creating or improving translations]]
+* [[Roadmap]]
+* [[Creating or improving translations]]
