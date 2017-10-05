@@ -9,6 +9,7 @@
 * Master
   * Support for custom sort order of computers (#126)
   * Use existing connection for remote control (#123)
+  * Configurable update interval
 * Local data plugin
   * Add CLI support
   * Add CSV import support
