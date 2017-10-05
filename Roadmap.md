@@ -17,6 +17,8 @@
   * Encrypt LDAP server password in settings
   * Use standard-conform LDAP filters (do not omit round brackets)
   * Add support for LDAPS/TLS (#77)
+* User session control plugin
+  * Add support for remote user logon (Windows only)
 
 ## Veyon 4.0.x (Q3/2017)
 
