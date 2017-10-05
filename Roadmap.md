@@ -2,9 +2,10 @@
 
 ## Veyon 4.1.x (Q2/2018)
 
-* Core module for encrypting/decrypting internal configurable passwords such as VNC server and LDAP server passwords (#87)
-* Extend plugin API by method for updating settings between versions
-* Move more platform-specific code from core to platform plugins
+* Core
+  * Add module for encrypting/decrypting internal configurable passwords such as VNC server and LDAP server passwords (#87)
+  * Extend plugin API by method for updating settings between versions
+  * Move more platform-specific code from core to platform plugins
 * Master
   * Support for custom sort order of computers (#126)
   * Use existing connection for remote control (#123)
