@@ -23,6 +23,7 @@
 
 ## Veyon 4.0.x (Q3/2017)
 
+* Current stable release series receiving only bug fixes
 * Relaunch as "Veyon"
 * Rewritten core architecture with support for plugins
 * Completely revised Master application 
