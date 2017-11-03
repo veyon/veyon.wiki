@@ -2,5 +2,5 @@
 
 We collect all ideas and suggestions for possible features, use cases etc. here so new developers can easily pick easy and small- or medium-sized tasks.
 
-* Time control e.g. for internet cafés ([#160](../../issues/160))
-* Live tests ([#167](../../issues/167))
+* Time control e.g. for internet cafés ([#160](../issues/160))
+* Live tests ([#167](../issues/167))
