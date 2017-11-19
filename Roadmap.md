@@ -24,6 +24,8 @@
   * Allow configuration of customized keyboard shortcuts
 * User session control plugin
   * Add support for remote user logon (Windows only)
+* Veyon Control:
+  * Automatic elevation for operations requiring higher priviledges
 
 ## Veyon 4.0.x (Q3/2017)
 
