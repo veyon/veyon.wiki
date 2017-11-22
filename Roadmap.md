@@ -25,6 +25,7 @@
 * User session control plugin
   * Add support for remote user logon (Windows only)
 * Veyon Control:
+  * Add "auth" plugin allowing to configure authentication method, e.g. create key pair or import public key
   * Automatic elevation for operations requiring higher priviledges
 
 ## Veyon 4.0.x (Q3/2017)
