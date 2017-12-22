@@ -2,3 +2,4 @@ We collect all ideas and suggestions for possible features, use cases etc. here 
 
 * Time control e.g. for internet cafés ([#160](../issues/160))
 * Live tests ([#167](../issues/167))
+* File transfer
