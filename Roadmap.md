@@ -11,6 +11,7 @@
 * Veyon Control
   * Automatic elevation for operations requiring higher privileges
 * Feature Store
+* Multi-seat/session capabilities for Linux and Windows (#270)
 
 ## Veyon 4.1.x (Q2/2018)
 
