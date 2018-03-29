@@ -18,24 +18,27 @@
 * Core
   * Add module for encrypting/decrypting internal configurable passwords such as VNC server and LDAP server passwords (#87)
   * Extend plugin API by method for updating settings between versions
-  * Move more platform-specific code from core to platform plugins
+  * Move all platform-specific code from core to platform plugins
 * Master
   * Support for custom sort order of computers (#126)
-  * Use existing connection for remote control to gain immediate access (#123)
   * Configurable update interval
+  * Configurable background color
 * Network objects plugin
   * Add CLI support
   * Add CSV import support
 * LDAP/AD plugin
-  * Encrypt LDAP server password in settings
+  * Encrypted LDAP server password in settings
   * Use standard-conform LDAP filters (do not omit round brackets)
   * Add support for LDAPS/TLS (#77)
 * Desktop services plugin
   * Run program feature: allow to configure predefined programs available in a sub menu
+  * Open website feature: allow to configure predefined websites available in a sub menu
 * Remote control
   * Allow configuration of customized keyboard shortcuts
 * AuthKeys plugin
   * New plugin allowing to configure manage authentication keys (#190)
+* External VNC server:
+  * Encrypted server password in settings
 
 ## Veyon 4.0.x (Q3/2017)
 
