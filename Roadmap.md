@@ -12,6 +12,8 @@
   * Automatic elevation for operations requiring higher privileges
 * Feature Store
 * Multi-seat/session capabilities for Linux and Windows (#270)
+* Remote control
+  * Allow configuration of customized keyboard shortcuts
 
 ## Veyon 4.1.x (Q2/2018)
 
@@ -33,8 +35,6 @@
 * Desktop services plugin
   * Run program feature: allow to configure predefined programs available in a sub menu
   * Open website feature: allow to configure predefined websites available in a sub menu
-* Remote control
-  * Allow configuration of customized keyboard shortcuts
 * AuthKeys plugin
   * New plugin allowing to configure manage authentication keys (#190)
 * External VNC server:
