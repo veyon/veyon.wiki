@@ -4,6 +4,8 @@
 
 * Master
   * Use existing connection for remote control to gain immediate access (#123)
+* Access control rules:
+  * Add support for condition with authentication key names (roles)
 * LDAP
   * Add support for secondary LDAP server (#134)
 * User session control plugin
