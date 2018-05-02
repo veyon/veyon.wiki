@@ -13,7 +13,6 @@
 * Veyon Control
   * Automatic elevation for operations requiring higher privileges
 * Feature Store
-* Multi-seat/session capabilities for Linux and Windows (#270)
 * Remote control
   * Allow configuration of customized keyboard shortcuts
 
@@ -23,6 +22,8 @@
   * Add module for encrypting/decrypting internal configurable passwords such as VNC server and LDAP server passwords (#87)
   * Extend plugin API by method for updating settings between versions
   * Move all platform-specific code from core to platform plugins
+* Service
+  * Multi-seat/session capabilities for Linux and Windows (#270)
 * Master
   * Support for custom sort order of computers (#126)
   * Configurable update interval
