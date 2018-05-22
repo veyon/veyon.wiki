@@ -2,6 +2,8 @@
 
 ## Veyon 4.2.x (Q4/2018)
 
+* General
+  * Better High-DPI support
 * Master
   * Use existing connection for remote control to gain immediate access (#123)
 * Access control rules:
