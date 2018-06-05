@@ -4,3 +4,4 @@ We collect all ideas and suggestions for possible features, use cases etc. here 
 * Live tests ([#167](../issues/167))
 * File transfer
 * Recording of monitored screens
+* Lock input devices of computer while being remote controlled
