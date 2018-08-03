@@ -1,6 +1,6 @@
 # Roadmap
 
-## Veyon 4.2.x (Q4/2018)
+## Veyon 4.2.x (Q1/2019)
 
 * General
   * Better High-DPI support
@@ -12,13 +12,11 @@
   * Add support for secondary LDAP server (#134)
 * User session control plugin
   * Add support for remote user logon (Windows only)
-* Veyon Control
-  * Automatic elevation for operations requiring higher privileges
 * Feature Store
 * Remote control
   * Allow configuration of customized keyboard shortcuts
 
-## Veyon 4.1.x (Q2/2018)
+## Veyon 4.1.x (Q3/2018)
 
 * Core
   * Add module for encrypting/decrypting internal configurable passwords such as VNC server and LDAP server passwords (#87)
