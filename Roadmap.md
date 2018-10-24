@@ -1,20 +1,22 @@
 # Roadmap
 
+## Veyon 5
+* User session control plugin
+  * Add support for remote user logon (Windows only)
+* Remote control
+  * Allow configuration of customized keyboard shortcuts
+
 ## Veyon 4.2.x (Q1/2019)
 
-* General
-  * Better High-DPI support
+* Provide subscriber edition with additional features (internet access control, network discovery/scanning plugin, multi-level hierarchy support for LDAP)
+* File distribution functionality
+* Broadcast a student's screen
 * Master
   * Use existing connection for remote control to gain immediate access (#123)
 * Access control rules:
   * Add support for condition with authentication key names (roles)
 * LDAP
   * Add support for secondary LDAP server (#134)
-* User session control plugin
-  * Add support for remote user logon (Windows only)
-* Feature Store
-* Remote control
-  * Allow configuration of customized keyboard shortcuts
 
 ## Veyon 4.1.x (Q3/2018)
 
