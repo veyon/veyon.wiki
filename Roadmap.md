@@ -1,20 +1,26 @@
 # Roadmap
 
-## Veyon 5
+## Veyon 5 (2020)
+
+* Modularized authentication methods
+* Support for SSL/TLS connections
+* Veyon Master Touch / QtQuick-based user interface
+* Basic ChromeOS support
+* Basic Android support
 * User session control plugin
   * Add support for remote user logon (Windows only)
 * Remote control
   * Allow configuration of customized keyboard shortcuts
+* Easily broadcast a student's screen
+* Access control rules:
+  * Add support for condition with authentication key names (roles)
 
-## Veyon 4.2.x (Q1/2019)
+## Veyon 4.2.x (Q2/2019)
 
 * Provide subscriber edition with additional features (internet access control, network discovery/scanning plugin, multi-level hierarchy support for LDAP)
 * File distribution functionality
-* Broadcast a student's screen
 * Master
   * Use existing connection for remote control to gain immediate access (#123)
-* Access control rules:
-  * Add support for condition with authentication key names (roles)
 * LDAP
   * Add support for secondary LDAP server (#134)
 
