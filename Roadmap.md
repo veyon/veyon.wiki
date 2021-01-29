@@ -1,6 +1,6 @@
 # Roadmap
 
-## Veyon 5 (Q2/2020)
+## Veyon 5 (Q3/2021)
 
 * Modularized authentication methods
 * Support for SSL/TLS connections
